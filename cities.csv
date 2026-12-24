@@ -1,8 +1,8 @@
 city,websites_read,hotels_to_book_whole,small_hotels_up_to_12_rooms_that_do_not_say,page
-Amsterdam,64,2,4,https://boutiqo.co/cities/amsterdam/where-to-stay/exclusive-use
+Amsterdam,62,2,4,https://boutiqo.co/cities/amsterdam/where-to-stay/exclusive-use
 Antwerp,19,1,1,https://boutiqo.co/cities/antwerp/where-to-stay/exclusive-use
-Athens,66,1,5,https://boutiqo.co/cities/athens/where-to-stay/exclusive-use
-Barcelona,76,3,0,https://boutiqo.co/cities/barcelona/where-to-stay/exclusive-use
+Athens,65,1,5,https://boutiqo.co/cities/athens/where-to-stay/exclusive-use
+Barcelona,73,3,0,https://boutiqo.co/cities/barcelona/where-to-stay/exclusive-use
 Basel,14,0,0,
 Bath,13,9,0,https://boutiqo.co/cities/bath/where-to-stay/exclusive-use
 Berlin,37,1,0,https://boutiqo.co/cities/berlin/where-to-stay/exclusive-use
@@ -16,18 +16,18 @@ Cologne,39,3,2,https://boutiqo.co/cities/cologne/where-to-stay/exclusive-use
 Copenhagen,25,0,0,
 Dublin,44,0,1,
 Dubrovnik,22,1,1,https://boutiqo.co/cities/dubrovnik/where-to-stay/exclusive-use
-Edinburgh,33,10,3,https://boutiqo.co/cities/edinburgh/where-to-stay/exclusive-use
+Edinburgh,32,10,3,https://boutiqo.co/cities/edinburgh/where-to-stay/exclusive-use
 Florence,75,1,1,https://boutiqo.co/cities/florence/where-to-stay/exclusive-use
 Geneva,19,1,0,https://boutiqo.co/cities/geneva/where-to-stay/exclusive-use
 Granada,10,0,1,
 Hamburg,43,0,3,
 Helsinki,11,1,0,https://boutiqo.co/cities/helsinki/where-to-stay/exclusive-use
-Ibiza,19,3,1,https://boutiqo.co/cities/ibiza/where-to-stay/exclusive-use
+Ibiza,19,3,2,https://boutiqo.co/cities/ibiza/where-to-stay/exclusive-use
 Krakow,48,1,0,https://boutiqo.co/cities/krakow/where-to-stay/exclusive-use
 Lake Como,21,0,1,
 Lisbon,71,1,0,https://boutiqo.co/cities/lisbon/where-to-stay/exclusive-use
 Ljubljana,17,0,0,
-London,77,4,0,https://boutiqo.co/cities/london/where-to-stay/exclusive-use
+London,77,5,0,https://boutiqo.co/cities/london/where-to-stay/exclusive-use
 Lyon,25,2,1,https://boutiqo.co/cities/lyon/where-to-stay/exclusive-use
 Madrid,31,0,0,
 Malaga,16,0,2,
@@ -37,21 +37,21 @@ Milan,77,1,1,https://boutiqo.co/cities/milan/where-to-stay/exclusive-use
 Munich,65,2,2,https://boutiqo.co/cities/munich/where-to-stay/exclusive-use
 Naples,51,0,4,
 Nice,35,2,2,https://boutiqo.co/cities/nice/where-to-stay/exclusive-use
-Oslo,10,1,0,https://boutiqo.co/cities/oslo/where-to-stay/exclusive-use
+Oslo,9,1,0,https://boutiqo.co/cities/oslo/where-to-stay/exclusive-use
 Oxford,10,1,0,https://boutiqo.co/cities/oxford/where-to-stay/exclusive-use
-Palermo,26,0,3,
+Palermo,25,0,3,
 Palma de Mallorca,45,2,3,https://boutiqo.co/cities/palma-de-mallorca/where-to-stay/exclusive-use
 Paris,99,4,0,https://boutiqo.co/cities/paris/where-to-stay/exclusive-use
 Porto,32,0,0,
-Prague,73,0,0,
+Prague,72,0,0,
 Reykjavik,14,0,0,
 Rome,84,3,0,https://boutiqo.co/cities/rome/where-to-stay/exclusive-use
 Salzburg,42,4,0,https://boutiqo.co/cities/salzburg/where-to-stay/exclusive-use
 San Sebastian,15,1,1,https://boutiqo.co/cities/san-sebastian/where-to-stay/exclusive-use
-Santorini,37,3,3,https://boutiqo.co/cities/santorini/where-to-stay/exclusive-use
-Seville,44,2,3,https://boutiqo.co/cities/seville/where-to-stay/exclusive-use
+Santorini,35,3,3,https://boutiqo.co/cities/santorini/where-to-stay/exclusive-use
+Seville,43,2,3,https://boutiqo.co/cities/seville/where-to-stay/exclusive-use
 Sorrento,46,1,1,https://boutiqo.co/cities/sorrento/where-to-stay/exclusive-use
-Split,37,0,3,
+Split,35,0,3,
 Stockholm,27,2,0,https://boutiqo.co/cities/stockholm/where-to-stay/exclusive-use
 Tallinn,18,1,0,https://boutiqo.co/cities/tallinn/where-to-stay/exclusive-use
 Valencia,13,0,1,
