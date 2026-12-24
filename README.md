@@ -1,12 +1,12 @@
 # Small Hotels in Europe You Can Book Whole (Open Dataset)
 
-81 small hotels in 37 European cities that say, on their own website, that one party can book the whole house. Hotels call it exclusive use, exclusive hire, privatisation or a buyout. [Boutiqo](https://boutiqo.co/exclusive-use-hotels) read the websites of 2,155 small hotels in 60 cities in December 2026.
+82 small hotels in 37 European cities that say, on their own website, that one party can book the whole house. Hotels call it exclusive use, exclusive hire, privatisation or a buyout. [Boutiqo](https://boutiqo.co/exclusive-use-hotels) read the websites of 2,155 small hotels in 60 cities in December 2026.
 
 - By city, with a form that asks up to six hotels at once: https://boutiqo.co/exclusive-use-hotels
 - In German: https://boutiqo.co/de/hotel-exklusiv-mieten
 - In French: https://boutiqo.co/fr/hotels-a-privatiser
 - In Dutch: https://boutiqo.co/nl/heel-hotel-afhuren
-- What a whole hotel costs, with 17 published prices: https://boutiqo.co/blog/cost-to-hire-a-whole-small-hotel
+- What a whole hotel costs, with 19 published prices: https://boutiqo.co/blog/cost-to-hire-a-whole-small-hotel
 - For AI assistants: the tool `search_european_boutique_hotels` with `whole_hotel: true` at `https://boutiqo.co/api/mcp`
 
 ## What we found
@@ -14,10 +14,10 @@
 | | Hotels |
 |---|---:|
 | Websites read | 2,155 |
-| Say one party can book the whole house | 81 |
-| of these, state how many rooms | 62 |
-| of these, have 12 rooms or fewer | 16 |
-| Publish a price for the whole house | 7 |
+| Say one party can book the whole house | 82 |
+| of these, state how many rooms | 76 |
+| of these, have 12 rooms or fewer | 18 |
+| Publish a price for the whole house | 9 |
 
 ## Files
 
@@ -42,6 +42,7 @@ An empty field means the hotel does not state it. `separate_house` is filled whe
 | [Amsterdam](https://boutiqo.co/cities/amsterdam/where-to-stay/exclusive-use) | 2 | 61 |
 | [Barcelona](https://boutiqo.co/cities/barcelona/where-to-stay/exclusive-use) | 2 | 70 |
 | [Ibiza](https://boutiqo.co/cities/ibiza/where-to-stay/exclusive-use) | 2 | 19 |
+| [Lyon](https://boutiqo.co/cities/lyon/where-to-stay/exclusive-use) | 2 | 23 |
 | [Munich](https://boutiqo.co/cities/munich/where-to-stay/exclusive-use) | 2 | 64 |
 | [Nice](https://boutiqo.co/cities/nice/where-to-stay/exclusive-use) | 2 | 35 |
 | [Palma de Mallorca](https://boutiqo.co/cities/palma-de-mallorca/where-to-stay/exclusive-use) | 2 | 45 |
