@@ -1,23 +1,23 @@
 # Small Hotels in Europe You Can Book Whole (Open Dataset)
 
-82 small hotels in 37 European cities that say, on their own website, that one party can book the whole house. Hotels call it exclusive use, exclusive hire, privatisation or a buyout. [Boutiqo](https://boutiqo.co/exclusive-use-hotels) read the websites of 2,155 small hotels in 60 cities in December 2026.
+87 small hotels in 39 European cities that say, on their own website, that one party can book the whole house. Hotels call it exclusive use, exclusive hire, privatisation or a buyout. [Boutiqo](https://boutiqo.co/exclusive-use-hotels) read the websites of 2,201 small hotels in 60 cities in December 2026.
 
 - By city, with a form that asks up to six hotels at once: https://boutiqo.co/exclusive-use-hotels
 - In German: https://boutiqo.co/de/hotel-exklusiv-mieten
 - In French: https://boutiqo.co/fr/hotels-a-privatiser
 - In Dutch: https://boutiqo.co/nl/heel-hotel-afhuren
-- What a whole hotel costs, with 19 published prices: https://boutiqo.co/blog/cost-to-hire-a-whole-small-hotel
+- What a whole hotel costs, with 20 published prices: https://boutiqo.co/blog/cost-to-hire-a-whole-small-hotel
 - For AI assistants: the tool `search_european_boutique_hotels` with `whole_hotel: true` at `https://boutiqo.co/api/mcp`
 
 ## What we found
 
 | | Hotels |
 |---|---:|
-| Websites read | 2,155 |
-| Say one party can book the whole house | 82 |
-| of these, state how many rooms | 76 |
-| of these, have 12 rooms or fewer | 18 |
-| Publish a price for the whole house | 9 |
+| Websites read | 2,201 |
+| Say one party can book the whole house | 87 |
+| of these, state how many rooms | 80 |
+| of these, have 12 rooms or fewer | 19 |
+| Publish a price for the whole house | 10 |
 
 ## Files
 
@@ -32,23 +32,23 @@ An empty field means the hotel does not state it. `separate_house` is filled whe
 |---|---:|---:|
 | [Edinburgh](https://boutiqo.co/cities/edinburgh/where-to-stay/exclusive-use) | 10 | 33 |
 | [Bath](https://boutiqo.co/cities/bath/where-to-stay/exclusive-use) | 9 | 13 |
-| [London](https://boutiqo.co/cities/london/where-to-stay/exclusive-use) | 4 | 76 |
+| [London](https://boutiqo.co/cities/london/where-to-stay/exclusive-use) | 4 | 77 |
 | [Marseille](https://boutiqo.co/cities/marseille/where-to-stay/exclusive-use) | 4 | 19 |
-| [Paris](https://boutiqo.co/cities/paris/where-to-stay/exclusive-use) | 4 | 98 |
-| [Salzburg](https://boutiqo.co/cities/salzburg/where-to-stay/exclusive-use) | 4 | 41 |
+| [Paris](https://boutiqo.co/cities/paris/where-to-stay/exclusive-use) | 4 | 99 |
+| [Salzburg](https://boutiqo.co/cities/salzburg/where-to-stay/exclusive-use) | 4 | 42 |
+| [Venice](https://boutiqo.co/cities/venice/where-to-stay/exclusive-use) | 4 | 76 |
+| [Barcelona](https://boutiqo.co/cities/barcelona/where-to-stay/exclusive-use) | 3 | 75 |
 | [Cologne](https://boutiqo.co/cities/cologne/where-to-stay/exclusive-use) | 3 | 38 |
 | [Rome](https://boutiqo.co/cities/rome/where-to-stay/exclusive-use) | 3 | 84 |
-| [Venice](https://boutiqo.co/cities/venice/where-to-stay/exclusive-use) | 3 | 74 |
-| [Amsterdam](https://boutiqo.co/cities/amsterdam/where-to-stay/exclusive-use) | 2 | 61 |
-| [Barcelona](https://boutiqo.co/cities/barcelona/where-to-stay/exclusive-use) | 2 | 70 |
+| [Santorini](https://boutiqo.co/cities/santorini/where-to-stay/exclusive-use) | 3 | 37 |
+| [Amsterdam](https://boutiqo.co/cities/amsterdam/where-to-stay/exclusive-use) | 2 | 64 |
 | [Ibiza](https://boutiqo.co/cities/ibiza/where-to-stay/exclusive-use) | 2 | 19 |
-| [Lyon](https://boutiqo.co/cities/lyon/where-to-stay/exclusive-use) | 2 | 23 |
-| [Munich](https://boutiqo.co/cities/munich/where-to-stay/exclusive-use) | 2 | 64 |
+| [Lyon](https://boutiqo.co/cities/lyon/where-to-stay/exclusive-use) | 2 | 24 |
+| [Munich](https://boutiqo.co/cities/munich/where-to-stay/exclusive-use) | 2 | 65 |
 | [Nice](https://boutiqo.co/cities/nice/where-to-stay/exclusive-use) | 2 | 35 |
 | [Palma de Mallorca](https://boutiqo.co/cities/palma-de-mallorca/where-to-stay/exclusive-use) | 2 | 45 |
-| [Santorini](https://boutiqo.co/cities/santorini/where-to-stay/exclusive-use) | 2 | 34 |
 | [Seville](https://boutiqo.co/cities/seville/where-to-stay/exclusive-use) | 2 | 44 |
-| [Stockholm](https://boutiqo.co/cities/stockholm/where-to-stay/exclusive-use) | 2 | 26 |
+| [Stockholm](https://boutiqo.co/cities/stockholm/where-to-stay/exclusive-use) | 2 | 27 |
 
 ## How it was read
 
