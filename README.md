@@ -8,6 +8,7 @@
 - In Dutch: https://boutiqo.co/nl/heel-hotel-afhuren
 - What a whole hotel costs, with 20 published prices: https://boutiqo.co/blog/cost-to-hire-a-whole-small-hotel
 - For AI assistants: the tool `search_european_boutique_hotels` with `whole_hotel: true` at `https://boutiqo.co/api/mcp`
+- Parking, breakfast, dogs, lifts and more for 2,036 small hotels, by city and as CSV: https://founden-bot.github.io/small-hotels-europe-open-data/
 
 ## What we found
 
